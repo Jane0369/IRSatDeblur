@@ -8,9 +8,10 @@
 
 | Archive | Download | Extraction code | Size |
 |:---|:---|:---:|---:|
+| `IRSatDeblur.zip` | **[Hugging Face](https://huggingface.co/datasets/Why0369/IRSatDeblur/resolve/main/IRSatDeblur.zip?download=true)** | — | 5.38 GB |
 | `IRSatDeblur.zip` | **[Baidu Netdisk](https://pan.baidu.com/s/1QmPmqv3NMhMh-GytF36dwQ?pwd=vpit)** | **`vpit`** | 5.38 GB |
 
-The archive contains the images for all three splits. Download it from the link above. GitHub's **Download ZIP** contains only the documentation, pair lists and checksum.
+The archive contains the images for all three splits. Both links provide the same file. The [Hugging Face dataset page](https://huggingface.co/datasets/Why0369/IRSatDeblur) also lists the image pairs. GitHub's **Download ZIP** contains only the documentation, pair lists and checksum.
 
 1. Check the downloaded file against [SHA256SUMS](SHA256SUMS). The expected file size is **5,382,412,657 bytes**.
 2. Extract the archive into an empty folder named `IRSatDeblur`. Its top-level directories are `train`, `val` and `test`.

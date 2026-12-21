@@ -8,9 +8,10 @@
 
 | 文件 | 下载入口 | 提取码 | 大小 |
 |:---|:---|:---:|---:|
+| `IRSatDeblur.zip` | **[Hugging Face](https://huggingface.co/datasets/Why0369/IRSatDeblur/resolve/main/IRSatDeblur.zip?download=true)** | — | 5.38 GB |
 | `IRSatDeblur.zip` | **[百度网盘下载](https://pan.baidu.com/s/1QmPmqv3NMhMh-GytF36dwQ?pwd=vpit)** | **`vpit`** | 5.38 GB |
 
-训练集、验证集和测试集都在同一个压缩包内。请从百度网盘下载图像。GitHub 的 **Download ZIP** 仅包含说明文档、配对清单和校验值。
+训练集、验证集和测试集都在同一个压缩包内。上方两个入口提供相同的文件，任选其一即可。也可在 [Hugging Face 数据集主页](https://huggingface.co/datasets/Why0369/IRSatDeblur) 查看配对清单。GitHub 的 **Download ZIP** 仅包含说明文档、配对清单和校验值。
 
 1. 下载后可核对 [SHA256SUMS](SHA256SUMS) 中的 SHA-256 校验值。完整文件大小为 5,382,412,657 字节。
 2. 新建 `IRSatDeblur` 文件夹并将压缩包解压至其中，解压后可直接看到 `train`、`val`、`test` 三个目录。
