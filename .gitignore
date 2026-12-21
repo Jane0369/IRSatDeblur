@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/SHA256SUMS
+!/splits/
+/splits/*
+!/splits/train.csv
+!/splits/val.csv
+!/splits/test.csv
